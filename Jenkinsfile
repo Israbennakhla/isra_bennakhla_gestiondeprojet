@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE = 'TON_USER_DOCKERHUB/gestion-projet-backend'
+        IMAGE = 'israbennakhla/gestion-projet-backend'
         DOCKERHUB = credentials('dockerhub-credentials')
     }
 
