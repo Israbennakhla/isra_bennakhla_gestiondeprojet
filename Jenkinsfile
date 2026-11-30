@@ -29,8 +29,7 @@ pipeline {
             }
             post {
                 always {
-                    junit allowEmptyResults: true, testResultsPattern: 'backend/target/surefire-reports/*.xml'
-                }
+                junit allowEmptyResults: true, testResults: 'backend/target/surefire-reports/*.xml'                }
             }
         }
 
