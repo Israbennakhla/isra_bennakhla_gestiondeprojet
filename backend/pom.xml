@@ -32,6 +32,14 @@
     </scm>
     <properties>
         <java.version>17</java.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- Propriétés SonarQube -->
+        <sonar.projectKey>isra_bennakhla_gestiondeprojet</sonar.projectKey>
+        <sonar.projectName>isra_bennakhla_gestiondeprojet</sonar.projectName>
+        <sonar.sources>src/main/java</sonar.sources>
+        <sonar.tests>src/test/java</sonar.tests>
+        <sonar.java.binaries>target/classes</sonar.java.binaries>
     </properties>
     <dependencies>
         <dependency>
